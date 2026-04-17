@@ -4,7 +4,7 @@
 
 A complete, production-ready hospital bed allocation system with:
 
-### ✅ 10 Python Files
+### ✅ Python Files
 1. **utils.py** - Reusable helper functions
 2. **01_data_exploration.py** - LOS dataset analysis (Part 1)
 3. **02_patient_generator.py** - Synthetic patient data (Part 2)
@@ -12,9 +12,8 @@ A complete, production-ready hospital bed allocation system with:
 5. **04_bed_allocation.py** - LP optimization (Part 4)
 6. **05_forecasting.py** - Occupancy forecasting (Part 5)
 7. **app.py** - Streamlit dashboard (Part 6)
-8. **run_all.py** - Automated pipeline execution
-9. **requirements.txt** - Dependencies
-10. **README.md** - Complete documentation
+8. **requirements.txt** - Dependencies
+9. **README.md** - Complete documentation
 
 ## 🎯 Project Highlights
 
@@ -24,13 +23,6 @@ A complete, production-ready hospital bed allocation system with:
 - ✅ **Data Science**: Complete EDA pipeline
 - ✅ **Software Engineering**: Modular, maintainable code
 - ✅ **Visualization**: Interactive Streamlit dashboard
-
-### Internship-Ready Features
-- 📝 Extensive documentation and comments
-- 🎓 Educational explanations of concepts
-- 🔧 Easy customization options
-- 📊 Professional visualizations
-- 🚀 Ready-to-deploy dashboard
 
 ## 🚦 Quick Start Instructions
 
@@ -46,12 +38,7 @@ pip install -r requirements.txt
 
 ### 3. Run the Pipeline
 
-**Option A: Automated (Recommended)**
-```bash
-python run_all.py
-```
-
-**Option B: Step-by-Step**
+**Step-by-Step**
 ```bash
 python 01_data_exploration.py
 python 02_patient_generator.py
@@ -232,12 +219,6 @@ This project will stand out in:
 - ✨ Technical interviews
 - ✨ Academic presentations
 - ✨ GitHub showcases
-
----
-
-**Built with ❤️ for healthcare optimization**
-
-**Making hospitals more efficient, one bed at a time.**
 
 ---
 
