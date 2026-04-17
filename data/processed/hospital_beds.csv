@@ -1,0 +1,4 @@
+ward_type,total_beds,initially_occupied,initially_available,initial_occupancy_rate,bed_priority,description
+ICU,48,36,12,75.0,1,Intensive Care Unit - Critical patient care with advanced life support
+General,292,204,88,69.86,3,General Medical/Surgical Ward - Standard inpatient care
+Isolation,60,18,42,30.0,2,Isolation Ward - Infectious disease control and quarantine

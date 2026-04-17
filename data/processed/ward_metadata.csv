@@ -1,0 +1,4 @@
+ward_type,avg_staffing_ratio,cost_per_day_usd,typical_equipment,discharge_planning_days
+ICU,2.0,2500,"Ventilators, Cardiac Monitors, Advanced Life Support",7
+General,6.0,800,"Standard Monitoring, Basic Equipment",3
+Isolation,4.0,1200,"Negative Pressure Rooms, PPE, Decontamination",5

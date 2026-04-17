@@ -1,0 +1,2 @@
+total_patients,assigned_patients,waiting_patients,assignment_rate,critical_assigned,critical_waiting,emergency_assigned,emergency_waiting
+500,142,358,28.4,73,0,135,37
